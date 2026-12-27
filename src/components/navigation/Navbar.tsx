@@ -72,13 +72,8 @@ export function Navbar() {
           <span className="flex h-9 w-9 items-center justify-center rounded-xl border border-[var(--neon-border)] bg-[var(--neon-soft)] text-[var(--neon-primary)] transition group-hover:shadow-[var(--neon-glow)]">
             <Terminal className="h-4 w-4" />
           </span>
-          <span className="flex flex-col leading-none">
-            <span className="text-[15px] font-bold">
-              SHOVIN<span className="text-[var(--neon-primary)]">.DEV</span>
-            </span>
-            <span className="mt-0.5 font-mono text-[10px] tracking-[0.18em] text-[var(--text-muted)] uppercase">
-              AWIE Studio
-            </span>
+          <span className="text-[15px] font-bold leading-none">
+            SHOVIN<span className="text-[var(--neon-primary)]">.DEV</span>
           </span>
         </Link>
 
