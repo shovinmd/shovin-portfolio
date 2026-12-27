@@ -54,7 +54,7 @@ export function HeroSection() {
               className="pointer-events-none absolute top-[48%] left-1/2 h-[78%] w-[78%] -translate-x-1/2 -translate-y-1/2 rounded-full border border-[rgba(57,255,20,0.16)]"
             />
 
-            <div className="relative aspect-[727/680] w-full">
+            <div className="relative aspect-[1312/1199] w-full">
               <Image
                 src={profile.portrait}
                 alt="Shovin Michel David — Software Developer"
