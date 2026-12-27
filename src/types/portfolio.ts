@@ -20,6 +20,7 @@ export interface ExperienceItem {
   id: string;
   role: string;
   organization: string;
+  organizationUrl?: string;
   period: string;
   location: string;
   type: "Founder" | "Research" | "Engineering";

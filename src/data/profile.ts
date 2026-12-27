@@ -72,6 +72,12 @@ export const profile: Profile = {
       handle: "shovin-michel-david",
     },
     {
+      id: "awie",
+      label: "AWIE Studio",
+      href: "https://awie.in",
+      handle: "awie.in",
+    },
+    {
       id: "email",
       label: "Email",
       href: "mailto:shovinmicheldavid1285@gmail.com",
@@ -110,6 +116,7 @@ export const profile: Profile = {
       id: "awie-studio",
       role: "Founder & Developer",
       organization: "AWIE Technology Studio",
+      organizationUrl: "https://awie.in",
       period: "2025 – Present",
       location: "India",
       type: "Founder",

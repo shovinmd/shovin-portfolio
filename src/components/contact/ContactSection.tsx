@@ -5,16 +5,17 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import {
   AlertCircle,
+  Award,
   CheckCircle2,
   Copy,
   Download,
   Github,
+  Globe,
   Linkedin,
   Loader2,
   Mail,
   Phone,
   Send,
-  Award,
 } from "lucide-react";
 import { profile } from "@/data/profile";
 import {
@@ -175,6 +176,8 @@ export function ContactSection() {
                           ? Github
                           : social.id === "linkedin"
                           ? Linkedin
+                          : social.id === "awie"
+                          ? Globe
                           : Award;
                       return (
                         <a

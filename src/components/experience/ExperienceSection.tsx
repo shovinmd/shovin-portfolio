@@ -1,4 +1,11 @@
-import { Briefcase, Calendar, CheckCircle2, GraduationCap, MapPin } from "lucide-react";
+import {
+  Briefcase,
+  Calendar,
+  CheckCircle2,
+  ExternalLink,
+  GraduationCap,
+  MapPin,
+} from "lucide-react";
 import { profile } from "@/data/profile";
 import { Reveal } from "@/components/ui/MotionPrimitives";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -43,9 +50,21 @@ export function ExperienceSection() {
                     <h3 className="mt-4 text-xl font-bold text-[var(--text-primary)]">
                       {exp.role}
                     </h3>
-                    <p className="mt-1 text-sm font-medium text-[var(--neon-emerald)]">
-                      {exp.organization}
-                    </p>
+                    {exp.organizationUrl ? (
+                      <a
+                        href={exp.organizationUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="mt-1 inline-flex items-center gap-1.5 text-sm font-medium text-[var(--neon-emerald)] transition hover:text-[var(--neon-primary)]"
+                      >
+                        <span>{exp.organization}</span>
+                        <ExternalLink className="h-3.5 w-3.5" />
+                      </a>
+                    ) : (
+                      <p className="mt-1 text-sm font-medium text-[var(--neon-emerald)]">
+                        {exp.organization}
+                      </p>
+                    )}
                     <p className="mt-3 text-sm leading-relaxed text-[var(--text-secondary)]">
                       {exp.summary}
                     </p>

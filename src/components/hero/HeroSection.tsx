@@ -9,6 +9,7 @@ import {
   Award,
   Download,
   Github,
+  Globe,
   Linkedin,
   Mail,
 } from "lucide-react";
@@ -173,6 +174,8 @@ export function HeroSection() {
                     ? Linkedin
                     : social.id === "credly"
                     ? Award
+                    : social.id === "awie"
+                    ? Globe
                     : Mail;
                 const isExternal = social.href.startsWith("http");
                 return (

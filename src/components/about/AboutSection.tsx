@@ -95,7 +95,15 @@ export function AboutSection() {
                   <div>
                     <dt className="text-xs text-[var(--text-muted)]">Studio</dt>
                     <dd className="text-sm font-medium text-[var(--text-primary)]">
-                      Founder &amp; Developer · AWIE Technology Studio
+                      Founder &amp; Developer ·{" "}
+                      <a
+                        href="https://awie.in"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-[var(--neon-emerald)] underline decoration-[var(--neon-border)] underline-offset-4 transition hover:text-[var(--neon-primary)]"
+                      >
+                        AWIE Technology Studio
+                      </a>
                     </dd>
                   </div>
                 </div>
