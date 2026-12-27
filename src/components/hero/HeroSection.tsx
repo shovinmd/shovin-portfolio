@@ -35,22 +35,22 @@ export function HeroSection() {
       className="relative flex min-h-screen items-center pt-28 pb-16 lg:pt-32 lg:pb-24"
     >
       <div className="section-container">
-        <div className="grid items-center gap-12 lg:grid-cols-[0.82fr_1.18fr] lg:gap-14">
-          {/* Left Portrait — open on background (no box/card), upper body to shoulders */}
+        <div className="grid items-center gap-10 lg:grid-cols-[1.02fr_1.08fr] lg:gap-12">
+          {/* Left Portrait — large, open on background, upper body to shoulders */}
           <motion.div
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-            className="relative order-1 mx-auto w-full max-w-[340px] sm:max-w-[390px] lg:sticky lg:top-24 lg:mx-0 lg:max-w-[460px]"
+            className="relative order-1 mx-auto w-full max-w-[440px] sm:max-w-[520px] lg:sticky lg:top-20 lg:mx-0 lg:-ml-6 lg:w-[108%] lg:max-w-[600px]"
           >
             {/* Ambient neon green aura directly behind portrait */}
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute top-[44%] left-1/2 h-[88%] w-[88%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgba(57,255,20,0.22)_0%,rgba(0,255,136,0.08)_42%,transparent_72%)] blur-3xl"
+              className="pointer-events-none absolute top-[45%] left-1/2 h-[96%] w-[96%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgba(57,255,20,0.24)_0%,rgba(0,255,136,0.09)_44%,transparent_72%)] blur-3xl"
             />
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute top-[46%] left-1/2 h-[72%] w-[72%] -translate-x-1/2 -translate-y-1/2 rounded-full border border-[rgba(57,255,20,0.14)]"
+              className="pointer-events-none absolute top-[48%] left-1/2 h-[78%] w-[78%] -translate-x-1/2 -translate-y-1/2 rounded-full border border-[rgba(57,255,20,0.16)]"
             />
 
             <div className="relative aspect-[727/680] w-full">
@@ -59,13 +59,13 @@ export function HeroSection() {
                 alt="Shovin Michel David — Software Developer"
                 fill
                 priority
-                sizes="(max-width: 640px) 340px, (max-width: 1024px) 390px, 460px"
-                className="object-contain object-bottom drop-shadow-[0_18px_42px_rgba(0,0,0,0.75)]"
+                sizes="(max-width: 640px) 440px, (max-width: 1024px) 520px, 600px"
+                className="object-contain object-bottom drop-shadow-[0_22px_52px_rgba(0,0,0,0.78)]"
               />
               {/* Seamless bottom fade straight into page background */}
               <div
                 aria-hidden="true"
-                className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[var(--bg-obsidian)] via-[rgba(3,5,4,0.65)] to-transparent"
+                className="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[var(--bg-obsidian)] via-[rgba(3,5,4,0.68)] to-transparent"
               />
             </div>
           </motion.div>
