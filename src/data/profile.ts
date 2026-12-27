@@ -73,7 +73,7 @@ export const profile: Profile = {
     },
     {
       id: "awie",
-      label: "AWIE Studio",
+      label: "AWIE",
       href: "https://awie.in",
       handle: "awie.in",
     },

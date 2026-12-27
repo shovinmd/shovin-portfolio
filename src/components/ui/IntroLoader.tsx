@@ -116,10 +116,6 @@ export function IntroLoader() {
                 style={{ width: `${progress}%` }}
               />
             </div>
-
-            <p className="mt-3 font-mono text-[10px] tracking-[0.22em] text-[#6c8573] uppercase">
-              SHOVIN.DEV // AWIE STUDIO
-            </p>
           </div>
         </motion.div>
       ) : null}
