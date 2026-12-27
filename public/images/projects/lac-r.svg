@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#040906"/>
+      <stop offset="1" stop-color="#0b1a12"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(400 240) rotate(90) scale(210 300)">
+      <stop stop-color="#00ff88" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#00ff88" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#glow)"/>
+  <g stroke="#39ff14" stroke-opacity="0.08">
+    <circle cx="400" cy="240" r="105" stroke-width="1.5"/>
+    <circle cx="400" cy="240" r="158" stroke-width="1.5" stroke-dasharray="6 8"/>
+    <circle cx="400" cy="240" r="215" stroke-width="1"/>
+  </g>
+  <!-- Connecting Nodes -->
+  <path d="M400 240L215 150M400 240L585 150M400 240L215 335M400 240L585 335" stroke="#39ff14" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="6 6"/>
+  <!-- Master ESP32 Hub -->
+  <rect x="330" y="175" width="140" height="130" rx="22" fill="#07140c" stroke="#39ff14" stroke-width="2.5"/>
+  <rect x="352" y="198" width="96" height="44" rx="10" fill="#0a2413" stroke="#00ff88" stroke-opacity="0.6"/>
+  <circle cx="380" cy="220" r="7" fill="#39ff14"/>
+  <circle cx="420" cy="220" r="7" fill="#39ff14"/>
+  <path d="M366 268H434" stroke="#39ff14" stroke-width="4" stroke-linecap="round"/>
+  <path d="M376 282H424" stroke="#00ff88" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.7"/>
+  <!-- Satellite Nodes -->
+  <g fill="#08160d" stroke="#00ff88" stroke-width="2">
+    <rect x="148" y="122" width="92" height="52" rx="12"/>
+    <rect x="560" y="122" width="92" height="52" rx="12"/>
+    <rect x="148" y="308" width="92" height="52" rx="12"/>
+    <rect x="560" y="308" width="92" height="52" rx="12"/>
+  </g>
+  <text x="194" y="153" text-anchor="middle" fill="#a8f5be" font-family="monospace" font-size="12">WHISPER</text>
+  <text x="606" y="153" text-anchor="middle" fill="#a8f5be" font-family="monospace" font-size="12">GEMINI</text>
+  <text x="194" y="339" text-anchor="middle" fill="#a8f5be" font-family="monospace" font-size="12">SENSORS</text>
+  <text x="606" y="339" text-anchor="middle" fill="#a8f5be" font-family="monospace" font-size="12">MOTORS</text>
+  <text x="40" y="460" fill="#39ff14" fill-opacity="0.7" font-family="monospace" font-size="14" letter-spacing="3">LAC-R // MULTI-NODE ESP32 ROBOT // ESP-NOW</text>
+</svg>
