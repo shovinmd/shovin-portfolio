@@ -1,3 +1,4 @@
+import { IntroLoader } from "@/components/ui/IntroLoader";
 import { CyberBackground } from "@/components/background/CyberBackground";
 import { Navbar } from "@/components/navigation/Navbar";
 import { HeroSection } from "@/components/hero/HeroSection";
@@ -12,6 +13,7 @@ import { Footer } from "@/components/navigation/Footer";
 export default function HomePage() {
   return (
     <>
+      <IntroLoader />
       <CyberBackground />
       <Navbar />
       <main className="relative">
